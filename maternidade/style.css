@@ -1,0 +1,77 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Área principal */
+.container {
+    width: 90%;
+    max-width: 700px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Logo da empresa */
+.logo {
+    max-width: 420px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Título */
+h1 {
+    color: #ff1f0f;
+    font-size: 2rem;
+    margin-bottom: 35px;
+}
+
+/* Menu dos links */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+}
+
+/* Botões/links */
+.menu a {
+    width: 100%;
+    max-width: 380px;
+    padding: 16px 20px;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #ff1f0f;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.menu a:hover {
+    background-color: #cc180c;
+    transform: scale(1.03);
+}
+
+/* Ajuste para telas pequenas */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .menu a {
+        font-size: 1rem;
+    }
+}

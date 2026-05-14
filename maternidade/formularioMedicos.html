@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro de Médicos</title>
+
+    <link rel="stylesheet" href="styleForm.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+
+        <img src="logotipo.png" alt="Logo da empresa" class="logo">
+
+
+        <h1>Cadastro de Médicos</h1>
+
+
+        <form action="cadastrarMedicos.php" method="post" class="formulario">
+
+
+            <div class="campo">
+                <label for="crm">CRM</label>
+                <input type="text" id="crm" name="crm" required>
+            </div>
+
+
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+
+            <div class="campo">
+                <label for="sobrenome">Sobrenome</label>
+                <input type="text" id="sobrenome" name="sobrenome" required>
+            </div>
+
+
+            <div class="campo">
+                <label for="formacao">Formação</label>
+                <input type="text" id="formacao" name="formacao" required>
+            </div>
+
+
+            <div class="campo">
+                <label for="especialidade">Especialidade</label>
+                <input type="text" id="especialidade" name="especialidade" required>
+            </div>
+
+
+            <button type="submit" class="btn-cadastrar">
+                Cadastrar
+            </button>
+
+        </form>
+        <form action="deletarMedicos.php" method="post" class="formulario">
+            <br>
+            <div class="campo">
+                <label for="deletar">Delete Médicos, insira CRM:</label>
+                <input type="text" id="crm" name="crm" required>
+            </div>
+
+            <button type="submit" class="btn-deletar">
+                DELETAR
+            </button>
+
+
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>
